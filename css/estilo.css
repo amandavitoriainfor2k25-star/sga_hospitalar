@@ -1,0 +1,272 @@
+/* Arquivo: css/estilo.css - estilo de todo o sistema SGA Hospitalar */
+/* Fonte Arial tamanho 12 [NF002]. Cores: roxo #86105e, rosa #e05cb8 */
+
+* { box-sizing: border-box; }
+
+/* =========================================================
+   TELA DE LOGIN (index.php)
+   ========================================================= */
+body.pagina-login {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 12px;
+    background: #86105e;
+}
+
+.login-topo {
+    background: #86105e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 14px 16px;
+}
+.login-cruz { width: 70px; height: 70px; flex-shrink: 0; }
+.login-nome h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+.login-nome p {
+    margin: 4px 0 0 6px;
+    color: #e56fbf;
+    font-size: 18px;
+}
+
+.login-meio {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 16px;
+    /* Coloque uma foto em imagem/fundo.jpg para aparecer atrás (opcional) */
+    background:
+        linear-gradient(rgba(134,16,96,0.62), rgba(134,16,96,0.62)),
+        url('../imagem/fundo.jpg') center / cover no-repeat,
+        #a45582;
+}
+
+.login-caixa {
+    width: 100%;
+    max-width: 680px;
+    background: #ffffff;
+    padding: 28px 48px 24px 48px;
+}
+.login-caixa h1 {
+    margin: 0 0 14px 0;
+    text-align: center;
+    font-size: 30px;
+    color: #000000;
+}
+.login-caixa label {
+    display: block;
+    margin: 12px 0 6px 18px;
+    font-size: 24px;
+    color: #000000;
+}
+.login-campo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #e0dfdb;
+    border-radius: 16px;
+    padding: 0 10px;
+    height: 60px;
+}
+.login-campo svg { width: 38px; height: 38px; flex-shrink: 0; }
+.login-campo input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    background: transparent;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 18px;
+    outline: none;
+}
+.login-botao { text-align: center; margin-top: 18px; }
+.login-botao button {
+    background: #e05cb8;
+    color: #000000;
+    border: 1px solid #f0b3dd;
+    border-radius: 24px;
+    width: 140px;
+    height: 40px;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 22px;
+    cursor: pointer;
+}
+.login-botao button:hover { background: #c94aa3; }
+
+.login-erro {
+    background: #ffe0e0;
+    color: #a40000;
+    border: 1px solid #d33;
+    padding: 10px;
+    margin: 0 0 6px 0;
+    font-size: 16px;
+    text-align: center;
+}
+
+.login-rodape {
+    background: #86105e;
+    color: #e56fbf;
+    text-align: center;
+    padding: 16px;
+    font-size: 16px;
+}
+
+/* Celular */
+@media (max-width: 700px) {
+    .login-topo { flex-direction: column; text-align: center; }
+    .login-cruz { width: 52px; height: 52px; }
+    .login-nome h2 { font-size: 26px; }
+    .login-nome p { font-size: 15px; margin-left: 0; }
+    .login-caixa { padding: 20px 18px; }
+    .login-caixa h1 { font-size: 24px; }
+    .login-caixa label { font-size: 19px; margin-left: 8px; }
+    .login-campo { height: 50px; }
+    .login-campo svg { width: 30px; height: 30px; }
+    .login-rodape { font-size: 13px; }
+}
+
+/* =========================================================
+   TELAS INTERNAS (fundo cinza, menu fixo à esquerda)
+   ========================================================= */
+body.sistema {
+    margin: 0;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 12px;
+    background: #e3e3e3;
+    color: #000000;
+}
+
+.cabecalho {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: 56px;
+    background: #86105e;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    z-index: 10;
+}
+.cabecalho-nome strong { display: block; font-size: 16px; }
+.cabecalho-nome span { color: #f2a6dc; font-size: 12px; }
+.cabecalho-usuario a { color: #ffd1ef; }
+
+.menu {
+    position: fixed;
+    top: 56px; left: 0; bottom: 0;
+    width: 200px;
+    background: #cfcfcf;
+    border-right: 2px solid #b5b5b5;
+    padding-top: 10px;
+    overflow-y: auto;
+}
+.menu a {
+    display: block;
+    padding: 11px 16px;
+    font-size: 12px;           /* menu: tamanho 12, cor preta [NF002] */
+    color: #000000;
+    text-decoration: none;
+    border-bottom: 1px solid #bdbdbd;
+}
+.menu a:hover { background: #e05cb8; }
+
+.conteudo {
+    margin-left: 200px;
+    padding: 76px 20px 30px 20px;
+}
+.conteudo h1 {
+    font-size: 20px;
+    color: #86105e;
+    margin: 0 0 14px 0;
+}
+.conteudo h2 { font-size: 15px; color: #86105e; margin: 22px 0 8px 0; }
+
+.caixa {
+    background: #ffffff;
+    border: 1px solid #c4c4c4;
+    padding: 16px;
+    margin-bottom: 18px;
+}
+
+.mensagem { padding: 10px; margin: 0 0 14px 0; border: 1px solid; }
+.mensagem.sucesso { background: #e0f5e0; color: #145214; border-color: #5ba85b; }
+.mensagem.erro { background: #ffe0e0; color: #a40000; border-color: #d33; }
+
+/* Formulários */
+.grade { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 16px; }
+.grade .inteira { grid-column: 1 / -1; }
+.conteudo label { display: block; font-weight: bold; }
+.conteudo input[type=text], .conteudo input[type=email], .conteudo input[type=password],
+.conteudo input[type=date], .conteudo input[type=time], .conteudo input[type=number],
+.conteudo select, .conteudo textarea {
+    width: 100%;
+    margin-top: 4px;
+    padding: 7px;
+    border: 1px solid #999;
+    background: #ffffff;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 12px;
+}
+.conteudo textarea { min-height: 70px; }
+.conteudo input[readonly] { background: #eeeeee; }
+
+.botao, .conteudo button {
+    background: #86105e;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+.botao:hover, .conteudo button:hover { background: #5e0b42; }
+.botao.cinza { background: #777777; }
+.botao.vermelho, button.vermelho { background: #b32020; }
+.botao.pequeno, button.pequeno { padding: 4px 9px; }
+
+.busca { display: flex; gap: 8px; margin-bottom: 14px; }
+.busca input { flex: 1; margin-top: 0 !important; }
+
+/* Tabelas */
+.rolagem { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #ffffff; }
+th { background: #86105e; color: #ffffff; text-align: left; padding: 8px; }
+td { padding: 8px; border-bottom: 1px solid #d0d0d0; vertical-align: top; }
+tr:nth-child(even) td { background: #f6f6f6; }
+form.em-linha { display: inline; }
+
+.etiqueta { padding: 2px 8px; font-weight: bold; border-radius: 3px; background: #ddd; }
+.etiqueta.emergencia { background: #e53935; color: #fff; }
+.etiqueta.urgente { background: #fb8c00; color: #fff; }
+.etiqueta.pouco-urgente { background: #43a047; color: #fff; }
+
+.painel-cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.painel-cartoes a {
+    background: #ffffff; border-left: 6px solid #86105e; padding: 18px;
+    color: #000; text-decoration: none; font-weight: bold; font-size: 14px;
+}
+.painel-cartoes a:hover { background: #fbe3f3; }
+
+/* Celular: o menu vira uma barra no topo */
+@media (max-width: 800px) {
+    .cabecalho { position: static; height: auto; flex-direction: column; padding: 10px; gap: 6px; text-align: center; }
+    .menu { position: static; width: 100%; display: flex; flex-wrap: wrap; padding: 0; border-right: none; }
+    .menu a { flex: 1 1 45%; text-align: center; }
+    .conteudo { margin-left: 0; padding: 16px 12px; }
+    .grade { grid-template-columns: 1fr; }
+}
+
+button.cinza, .conteudo button.cinza { background: #777777; }
